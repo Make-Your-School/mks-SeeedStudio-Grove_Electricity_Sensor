@@ -8,7 +8,7 @@ Der Sensor misst die Stärke eines Wechselstroms.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen der Rohwert, die Amplitude und der Effektivwert des Stroms (in mA)
 
 > **Achtung:** Arbeite niemals selbst an 230V Netzspannung - Lebensgefahr!

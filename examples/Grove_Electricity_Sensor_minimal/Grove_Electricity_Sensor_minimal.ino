@@ -14,7 +14,7 @@
 
     void setup()
     {
-        Serial.begin(9600);
+        Serial.begin(115200);
         pins_init();
     }
     void loop()
