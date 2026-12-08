@@ -33,14 +33,14 @@ void loop() {
     // kleinster messbarer Strom: 8.6mA
     float effektivWert = scheitelWert / 1.414;
 
-    Serial.print("Sensor: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Sensor:");
     Serial.print(maximalWert);
-    Serial.print(" → Scheitelwert: ");
+    Serial.print(",Scheitelwert_mA:");
     // nur eine Nachkommastelle ausgeben
     Serial.print(scheitelWert, 1);
-    Serial.print(" mA → Effektivwert: ");
-    Serial.print(effektivWert, 1);
-    Serial.println(" mA");
+    Serial.print(",Effektivwert_mA:");
+    Serial.println(effektivWert, 1);
 }
 
 // misst eine Zeit lang und gibt den größten Wert zurück
