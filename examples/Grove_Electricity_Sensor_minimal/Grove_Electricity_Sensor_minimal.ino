@@ -48,6 +48,7 @@ int leseMaximalWert() {
     int maximalWert = 0;
     unsigned long startZeit = millis();
     while ((millis() - startZeit) < messDauer) {
+        // analogRead liefert einen Wert von 0 bis 1023
         int sensorWert = analogRead(sensorPin);
         // merke dir den größten Wert
         if (sensorWert > maximalWert) {
