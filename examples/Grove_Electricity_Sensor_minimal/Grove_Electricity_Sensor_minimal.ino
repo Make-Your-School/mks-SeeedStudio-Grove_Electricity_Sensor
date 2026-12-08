@@ -1,3 +1,5 @@
+// minimal Beispiel um einen Wechselstrom zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /****************************************************************************/  
     //  Function: Measure the amplitude current of the alternating current and
