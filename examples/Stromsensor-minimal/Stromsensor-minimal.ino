@@ -1,5 +1,6 @@
 // minimal Beispiel um einen Wechselstrom zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Electricity_Sensor
 
 // basiert auf dem Beispiel für den Grove - Electricity Sensor
 // von www.seeedstudio.com (19.01.2013)
