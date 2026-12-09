@@ -19,7 +19,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Electricity_Sensor_minimal.ino");
+    Serial.println("Stromsensor-minimal.ino");
 
     pinMode(sensorPin, INPUT);
 }
